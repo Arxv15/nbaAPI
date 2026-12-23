@@ -44,6 +44,12 @@ Supported stats: `PTS`, `REB`, `AST`, `3PM`, `PRA`
 
 Unknown players and teams return 404. Invalid input returns 422.
 
+## Deployment
+
+The Docker image is stored in Amazon ECR and runs on AWS Lambda behind a public function URL. The Lambda Web Adapter lets the same image run locally, in CI and on Lambda. Warm requests return in about 200 ms.
+
+![Live API on AWS Lambda](images/live-api.png)
+
 ## Run with Docker
 
 ```bash
